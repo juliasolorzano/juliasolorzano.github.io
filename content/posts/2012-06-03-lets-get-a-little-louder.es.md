@@ -2,6 +2,7 @@
 date: 2012-06-03
 slug: lets-get-a-little-louder
 title: Hay que alzar un poco más la voz
+description: "Un relato personal sobre acoso en un evento social de una conferencia, y por qué alzar la voz importa para la comunidad tecnológica."
 ---
 
 Hace un mes, asistí a una conferencia de diseño y desarrollo front-end. Estaba muy emocionada de asistir. Mi empleador incluso patrocinó la conferencia para mostrar su apoyo.

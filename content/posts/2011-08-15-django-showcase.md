@@ -2,6 +2,7 @@
 date: 2011-08-15
 slug: django-showcase
 title: django-showcase
+description: "Announcing django-showcase, a lightweight Django app that works as a starting structure for showing off writing samples, photos or other work."
 url: /blog/2011/aug/15/django-showcase/
 ---
 

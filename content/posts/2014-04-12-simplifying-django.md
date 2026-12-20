@@ -2,6 +2,7 @@
 date: 2014-04-12
 slug: simplifying-django
 title: Simplifying Django
+description: "Taking on the view that Django is only for content-heavy sites, and how to use it for modern web applications. Originally published on O'Reilly Radar."
 ---
 
 **The original post is listed on the O'Reilly Radar blog: [http://radar.oreilly.com/2014/04/simplifying-django.html](http://radar.oreilly.com/2014/04/simplifying-django.html)**

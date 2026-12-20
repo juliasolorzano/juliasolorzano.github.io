@@ -6,6 +6,10 @@
       <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
         {{ time.Format ":date_long" .Date }}
       </time>
+      {{/* Only shown when front matter sets an explicit lastmod at least a day after the publish date */}}
+      {{ if .Lastmod.After (.Date.AddDate 0 0 1) }}
+      <span class="post__updated">{{ i18n "updated" }} <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">{{ time.Format ":date_long" .Lastmod }}</time></span>
+      {{ end }}
       <span class="post__reading-time">{{ math.Round (div (countwords .Content) 200.0) }} {{ i18n "min_read" }}</span>
     </div>
   </header>

@@ -2,6 +2,7 @@
 date: 2014-04-12
 slug: simplifying-django
 title: Simplificando Django
+description: "Una respuesta a la idea de que Django solo sirve para sitios con mucho contenido, y cómo usarlo en aplicaciones web modernas. Publicado originalmente en O'Reilly Radar."
 ---
 
 **La publicación original está en el blog de O'Reilly Radar: [http://radar.oreilly.com/2014/04/simplifying-django.html](http://radar.oreilly.com/2014/04/simplifying-django.html)**

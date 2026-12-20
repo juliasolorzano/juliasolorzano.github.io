@@ -2,6 +2,7 @@
 date: 2014-08-26
 slug: pressing-pause
 title: Pressing pause
+description: "Taking time to pause and reflect after twelve weeks teaching at The Iron Yard and finishing the Lightweight Django book, as a daughter starts kindergarten."
 ---
 
 ![Mary Cassatt, Breakfast in Bed](/assets/images/breakfast-in-bed-1897.jpg)

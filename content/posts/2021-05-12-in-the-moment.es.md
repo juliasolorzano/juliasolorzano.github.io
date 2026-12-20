@@ -2,6 +2,7 @@
 date: 2021-05-12
 slug: in-the-moment
 title: En el momento
+description: "Un ensayo personal sobre estar presente cuando un corredor se desplomó en el vecindario un día de verano de 2011."
 ---
 
 Era principios del verano de 2011 y el perro necesitaba un paseo. Junté mis cosas, me puse los zapatos para caminar y salí a hacer la vuelta habitual por el vecindario.

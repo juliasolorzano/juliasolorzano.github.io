@@ -2,6 +2,7 @@
 date: 2014-02-24
 slug: virtual-volunteering
 title: Virtual volunteering
+description: "Notes from speaking at PyTennessee 2014 in Nashville, and the ideas behind virtual volunteering."
 ---
 
 This past weekend I had the unique opportunity to speak at a first time conference [PyTennessee 2014](http://www.pytennessee.org/) in Nashville, TN. I gave a talk called "To the Moon and Back: Taking the Leap in Solving Big Problems." It's a talk I had given at [SecondConf 2013](http://secondconf.com/2013/) and am very happy to have been given the opportunity to bring this talk to the Python community.

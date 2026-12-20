@@ -2,6 +2,7 @@
 date: 2014-09-15
 slug: what-i-learned-from-teaching
 title: Lo que aprendí de enseñar
+description: "Lecciones aprendidas al enseñar programación y nuevas formas de llegar a los estudiantes."
 ---
 
 ![Julia Solórzano, Girl Develop It RDU](/assets/images/julia-solorzano-gdirdu-teaching.jpg)

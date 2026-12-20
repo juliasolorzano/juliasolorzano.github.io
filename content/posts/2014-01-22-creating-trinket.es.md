@@ -2,6 +2,7 @@
 date: 2014-01-22
 slug: creating-trinket
 title: Creando trinket
+description: "Cómo una startup de tecnología educativa cambió la marca de Coursefork a trinket: por qué el nombre anterior no funcionaba y cómo se construyó la nueva marca."
 ---
 
 Durante las últimas cuatro semanas, he estado ayudando a liderar un esfuerzo de rebranding para [Coursefork](http://coursefork.org). Ha sido un viaje interesante para nuestro equipo y quería compartir cómo llegamos a nuestra nueva marca.

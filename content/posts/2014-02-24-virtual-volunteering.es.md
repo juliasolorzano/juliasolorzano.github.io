@@ -2,6 +2,7 @@
 date: 2014-02-24
 slug: virtual-volunteering
 title: Voluntariado virtual
+description: "Notas de la charla en PyTennessee 2014 en Nashville y las ideas detrás del voluntariado virtual."
 ---
 
 El fin de semana pasado tuve la oportunidad única de hablar en una conferencia por primera vez, [PyTennessee 2014](http://www.pytennessee.org/) en Nashville, TN. Di una charla llamada "To the Moon and Back: Taking the Leap in Solving Big Problems." Es una charla que había dado en [SecondConf 2013](http://secondconf.com/2013/) y estoy muy contenta de haber tenido la oportunidad de traerla a la comunidad de Python.

@@ -2,6 +2,7 @@
 date: 2012-06-03
 slug: lets-get-a-little-louder
 title: Lets get a little louder
+description: "A personal account of harassment at a conference social event, and why speaking up matters for the tech community."
 url: /blog/2012/jun/3/lets-get-little-louder/
 ---
 

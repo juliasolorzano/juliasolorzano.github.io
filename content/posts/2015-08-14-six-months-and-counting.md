@@ -2,6 +2,7 @@
 date: 2015-08-14
 slug: six-months-and-counting
 title: Six months and counting
+description: "A six-month update after joining 18F, covering what has been going on since the last post."
 ---
 
 ![Six Months and Counting](/assets/images/six-months-and-counting.jpg)

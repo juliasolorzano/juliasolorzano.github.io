@@ -2,6 +2,7 @@
 date: 2013-08-20
 slug: teen-tech-camp-recap
 title: Teen Tech camp recap
+description: "A recap of organizing the 2013 Teen Tech Camp in Durham, NC, from the idea behind it to how the day went."
 ---
 
 As some of you [may already know](https://exitevent.com/teen-tech-camp-hosts-future-developers-1389.asp), last week I had the honor and privilege to help organize the 2013 Teen Tech Camp in Durham, North Carolina. The event was extremely challenging, fun and one of the most rewarding things I have ever been a part of.

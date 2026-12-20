@@ -2,6 +2,7 @@
 date: 2013-06-27
 slug: what-ive-been-up-to-lately
 title: What I've been up to lately
+description: "A life and work update: joining Girl Develop It RDU as a co-leader and organizing events and classes for women in tech around the Triangle."
 ---
 
 So. It's been a while since I wrote a post. Mostly because... well... I've been busy.

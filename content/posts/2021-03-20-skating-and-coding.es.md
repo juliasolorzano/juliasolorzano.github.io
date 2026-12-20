@@ -2,6 +2,7 @@
 date: 2021-03-20
 slug: skating-and-coding
 title: Patinar y programar
+description: "Cómo ver la película mid90s llevó a reflexionar sobre el skate y la programación, y cómo se relacionan."
 ---
 
 Recientemente vi la película [mid90s](https://en.wikipedia.org/wiki/Mid90s). Y me hizo pensar mucho sobre patinar... y programar... y cómo los dos se relacionan entre sí en mi vida.

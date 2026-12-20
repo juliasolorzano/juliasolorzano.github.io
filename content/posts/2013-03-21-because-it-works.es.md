@@ -2,6 +2,7 @@
 date: 2013-03-21
 slug: because-it-works
 title: Porque funciona
+description: "Las cifras detrás de los esfuerzos de inclusión de PyCon 2013: 20% de asistentes mujeres, más de 40 jóvenes en los tutoriales Young Coders y más de 2,500 asistentes en total."
 ---
 
 Ayer escribí una publicación sobre el [increíble tiempo que pasé en PyCon 2013](/blog/2013/03/20/thoughts-after-attending-my-second-pycon/). Lo que no mencioné en esa publicación fue lo que la comunidad ha estado haciendo para asegurar que haya cosas increíbles para todos.

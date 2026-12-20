@@ -2,6 +2,7 @@
 date: 2021-03-20
 slug: skating-and-coding
 title: Skating and Coding
+description: "How watching the film mid90s led to reflections on skating and coding, and how the two relate."
 ---
 
 I recently watched the film [mid90s](https://en.wikipedia.org/wiki/Mid90s). And it got me thinking a lot about skating... and coding... and how the two relate to each other in my life.

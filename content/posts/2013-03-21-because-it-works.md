@@ -2,6 +2,7 @@
 date: 2013-03-21
 slug: because-it-works
 title: Because it works
+description: "The numbers behind PyCon 2013's inclusion efforts: 20% women attendees, 40+ teens in the Young Coders tutorials and 2,500+ attendees overall."
 ---
 
 Yesterday, I wrote a post about the [awesome time I had at PyCon 2013](/blog/2013/03/20/thoughts-after-attending-my-second-pycon/). What I failed to mention in that post, was what the community has been doing to ensure that there is awesomeness for all.

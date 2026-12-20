@@ -2,6 +2,7 @@
 date: 2021-01-11
 slug: practicing-security-experience
 title: On practicing Security Experience
+description: "Introducing 'security experience': how new product features and changes affect the security and privacy of users."
 ---
 
 ![What's the difference between viruses, trojans, worms, etc? It doesn't matter. It's all crap no one wants on their computer. Stop teaching users worthless information that they'll never use. Taylor Swift](/assets/images/swift-on-security.png)

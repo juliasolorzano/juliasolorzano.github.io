@@ -2,6 +2,7 @@
 date: 2013-10-30
 slug: and-now-for-something-completely-different
 title: And now for something completely different
+description: "Announcing a career change after two years at Caktus Consulting Group, and why education became the focus."
 ---
 
 

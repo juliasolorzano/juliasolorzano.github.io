@@ -2,6 +2,7 @@
 date: 2014-08-26
 slug: pressing-pause
 title: Presionando pausa
+description: "Una pausa para reflexionar tras doce semanas de enseñanza en The Iron Yard y de terminar el libro Lightweight Django, mientras una hija comienza el kínder."
 ---
 
 ![Mary Cassatt, Breakfast in Bed](/assets/images/breakfast-in-bed-1897.jpg)

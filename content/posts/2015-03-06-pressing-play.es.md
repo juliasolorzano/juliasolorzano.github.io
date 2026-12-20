@@ -2,6 +2,7 @@
 date: 2015-03-06
 slug: pressing-play
 title: Presionando play
+description: "Lo que pasó durante un tiempo libre en el otoño de 2014: tiempo en familia, charlas en Frontporch.io y BlendConf y el lanzamiento del libro Lightweight Django."
 ---
 
 ![Corriendo hacia el mañana](/assets/images/running-towards-sun.jpg)

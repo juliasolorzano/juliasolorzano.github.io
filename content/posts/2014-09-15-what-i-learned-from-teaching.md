@@ -2,6 +2,7 @@
 date: 2014-09-15
 slug: what-i-learned-from-teaching
 title: What I've learned from teaching
+description: "Lessons learned from teaching programming, and new ways to reach students."
 ---
 
 ![Julia Solórzano, Girl Develop It RDU](/assets/images/julia-solorzano-gdirdu-teaching.jpg)

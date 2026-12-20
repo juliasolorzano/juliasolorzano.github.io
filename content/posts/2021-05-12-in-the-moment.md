@@ -2,6 +2,7 @@
 date: 2021-05-12
 slug: in-the-moment
 title: In the Moment
+description: "A personal essay about being present when a jogger collapsed in the neighborhood one summer day in 2011."
 ---
 
 It was early summer 2011 and the dog needed a walk. I got my things together, strapped on my walking shoes and headed out for the usual loop through the neighborhood.

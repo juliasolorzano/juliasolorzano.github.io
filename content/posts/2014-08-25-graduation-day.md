@@ -2,6 +2,7 @@
 date: 2014-08-25
 slug: graduation-day
 title: Graduation day
+description: "Celebrating the first graduating cohort of The Iron Yard in Durham, NC, and the students' Demo Day showcase."
 ---
 
 Last week I had the honor of helping graduate the very first cohort of students from The Iron Yard in Durham, NC. The entire day was filled with gratitude, kind words, thoughts and a brilliant showcase of the amazing work the students created during their intensive twelve weeks of training.

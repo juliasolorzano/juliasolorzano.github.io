@@ -2,6 +2,7 @@
 date: 2015-08-14
 slug: six-months-and-counting
 title: Seis meses y contando
+description: "Una actualización a seis meses de unirse a 18F, con lo que ha pasado desde la última publicación."
 ---
 
 ![Seis meses y contando](/assets/images/six-months-and-counting.jpg)

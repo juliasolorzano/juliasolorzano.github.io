@@ -2,6 +2,7 @@
 date: 2015-03-06
 slug: pressing-play
 title: Pressing play
+description: "What happened during time off in fall 2014: family time, speaking at Frontporch.io and BlendConf, and the Lightweight Django book launch."
 ---
 
 ![Running Towards Tomorrow](/assets/images/running-towards-sun.jpg)

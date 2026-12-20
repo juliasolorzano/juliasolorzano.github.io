@@ -2,6 +2,7 @@
 date: 2012-03-20
 slug: review-of-cosmonaut-stylus
 title: Review of the Cosmonaut stylus
+description: "First impressions of the Cosmonaut stylus from Studio Neat for quick digital sketching, after seeing it at a PyCon talk."
 url: /blog/2012/mar/20/review-cosmonaut-stylus-pen/
 ---
 

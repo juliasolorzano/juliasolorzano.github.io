@@ -2,6 +2,7 @@
 date: 2012-07-11
 slug: an-or-a-django-template-filter
 title: An or a Django template filter
+description: "Introducing anora, a Django template filter that chooses between 'a' and 'an' based on the word that follows."
 ---
 
 I find that most projects are created out of need. You either look for something that does what you need, come up with an idea, find something that almost does what you want or both. That is how I created a new filter: anora.

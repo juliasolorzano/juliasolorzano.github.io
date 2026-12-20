@@ -2,6 +2,7 @@
 date: 2013-01-10
 slug: empowering-women-by-teaching
 title: Fortaleciendo a las mujeres a través de la enseñanza
+description: "Por qué enseñar a programar a mujeres ayuda a involucrar a más mujeres en las comunidades de programación, tras una primera clase de Girl Develop It."
 ---
 
 Mucha gente ha estado haciendo la siguiente pregunta: ¿cómo involucrar a más mujeres en diversas comunidades de programación? Este cuestionamiento ha llevado a grandes discusiones sobre [cuidado infantil subsidiado en conferencias de tecnología](http://pycon.blogspot.com/2012/11/survey-subsidized-childcare-at-pycon.html) y más enfoque en la diversidad en programación.

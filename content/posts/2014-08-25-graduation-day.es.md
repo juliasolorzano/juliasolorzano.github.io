@@ -2,6 +2,7 @@
 date: 2014-08-25
 slug: graduation-day
 title: Día de graduación
+description: "Celebrando a la primera generación de graduados de The Iron Yard en Durham, Carolina del Norte, y la muestra de proyectos del Demo Day."
 ---
 
 La semana pasada tuve el honor de ayudar a graduar a la primera generación de estudiantes de The Iron Yard en Durham, NC. Todo el día estuvo lleno de gratitud, palabras amables, reflexiones y una brillante muestra del increíble trabajo que los estudiantes crearon durante sus intensivas doce semanas de entrenamiento.

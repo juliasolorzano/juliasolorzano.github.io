@@ -2,6 +2,7 @@
 date: 2012-07-11
 slug: an-or-a-django-template-filter
 title: Un filtro de plantilla Django para "an" o "a"
+description: "Presentación de anora, un filtro de plantillas de Django que elige entre 'a' y 'an' según la palabra que sigue."
 ---
 
 Encuentro que la mayoría de los proyectos nacen de una necesidad. O buscas algo que haga lo que necesitas, se te ocurre una idea, encuentras algo que casi hace lo que quieres, o ambas. Así fue como creé un nuevo filtro: anora.

@@ -2,6 +2,7 @@
 date: 2011-08-20
 slug: simple-setup-of-your-django-files
 title: A simple set-up of your django project files
+description: "A clean, organized way to structure Django project files, with a sample directory layout for apps, assets, templates and settings."
 url: /blog/2011/aug/20/simple-set-up-of-your-django-project-files/
 ---
 

@@ -2,6 +2,7 @@
 date: 2012-06-24
 slug: a-post-post
 title: A post post
+description: "An update on Let's Get Louder, a pledge for Django community members to support conference codes of conduct, plus thanks for the support received."
 url: /blog/2012/jun/24/post-post/
 ---
 

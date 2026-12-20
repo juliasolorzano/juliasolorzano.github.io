@@ -2,6 +2,7 @@
 date: 2011-08-20
 slug: simple-setup-of-your-django-files
 title: Una configuración sencilla de los archivos de tu proyecto Django
+description: "Una forma limpia y organizada de estructurar los archivos de un proyecto Django, con un ejemplo de directorios para apps, recursos, plantillas y configuración."
 ---
 
 Me gusta la organización. Mantener las cosas limpias, simples y fáciles de encontrar hace que el flujo de trabajo sea fluido y ayuda a mantener a todos sincronizados cuando trabajas en equipo.

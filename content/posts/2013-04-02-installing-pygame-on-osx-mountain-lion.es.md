@@ -2,6 +2,7 @@
 date: 2013-04-02
 slug: installing-pygame-on-osx-mountain-lion
 title: Instalando PyGame en OSX Mountain Lion
+description: "Notas sobre cómo instalar PyGame en OS X Mountain Lion y los dolores de cabeza de configurar un entorno de desarrollo local."
 ---
 
 Configurar el entorno de desarrollo local es parte del oficio cuando programas. Todos hemos tenido que hacerlo en algún momento de nuestras carreras y compartido los dolores de cabeza que trae.

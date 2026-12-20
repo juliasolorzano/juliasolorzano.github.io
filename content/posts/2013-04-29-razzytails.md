@@ -2,6 +2,7 @@
 date: 2013-04-29
 slug: razzytails
 title: Razzytails
+description: "Razzytails, a pygame game built with a colleague, and the time spent on it during Caktus Consulting Group's Ship It Day."
 ---
 
 Over the past few months, my colleague [Caleb](https://twitter.com/CalebSmithNC) and I had been developing a game using [pygame](http://www.pygame.org/). We had worked on it from time to time, figuring out the game mechanics, writing code, sketching out ideas and creating game assets.

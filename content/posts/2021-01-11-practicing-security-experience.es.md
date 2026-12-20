@@ -2,6 +2,7 @@
 date: 2021-01-11
 slug: practicing-security-experience
 title: Sobre la práctica de la Experiencia de Seguridad
+description: "Presentación de la 'experiencia de seguridad': cómo las nuevas funciones y cambios en un producto afectan la seguridad y la privacidad de las personas usuarias."
 ---
 
 ![¿Cuál es la diferencia entre virus, troyanos, gusanos, etc? No importa. Todo es basura que nadie quiere en su computadora. Dejen de enseñar a los usuarios información inútil que nunca van a usar. Taylor Swift](/assets/images/swift-on-security.png)

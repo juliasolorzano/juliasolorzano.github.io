@@ -2,6 +2,7 @@
 date: 2014-05-09
 slug: joining-the-iron-yard
 title: Joining the iron yard
+description: "Joining The Iron Yard to teach, after mentoring at Pearl Hacks, a hackathon for college and high-school women at UNC-Chapel Hill."
 ---
 
 This past March I had the privilege to be a mentor for [Pearl Hacks](https://pearlhacks.com/), a hackathon for college and high-school aged women at UNC-CH. It was an inspiring event for me and I really enjoyed seeing all of the amazing things that the students came up with! I had the opportunity to teach some of the attendees about [Django](https://djangoproject.com) and the fundamentals of starting their first Django project. It was very nostalgic and it also made me realize one thing: I love teaching.

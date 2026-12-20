@@ -2,6 +2,7 @@
 date: 2013-07-31
 slug: durham-teen-tech-camp-press-release
 title: 2013 Teen Tech camp press release
+description: "Press release for Teen Tech Camp 2013, a one-day Refresh the Triangle event teaching Python programming to Durham-area teens with Raspberry Pi computers."
 ---
 
 FOR IMMEDIATE RELEASE

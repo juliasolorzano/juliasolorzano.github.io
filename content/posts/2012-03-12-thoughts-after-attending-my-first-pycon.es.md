@@ -2,6 +2,7 @@
 date: 2012-03-12
 slug: thoughts-after-attending-my-first-pycon
 title: Reflexiones después de asistir a mi primer PyCon
+description: "Reflexiones tras asistir a un primer PyCon como alguien que trabaja sobre todo en front-end."
 ---
 
 Hace unos meses, estaba esperando afuera de la Free State Brewery para encontrarme con mi amigo [Adam](http://www.adamfast.com/) para comer. Iba a ser una de las últimas veces que comería ahí antes de mi mudanza a la Costa Este. Mientras me perdía en mi teléfono esperando, escuché un "Hey Julia" y levanté la vista para ver a [Jacob](http://jacobian.org/), [Frank](http://www.frankwiles.com/) y [Jeff](http://twitter.com/webology/). Nos pusimos al día un rato y luego salió el tema de asistir a PyCon.

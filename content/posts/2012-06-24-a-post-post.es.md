@@ -2,6 +2,7 @@
 date: 2012-06-24
 slug: a-post-post
 title: Una publicación post-publicación
+description: "Una actualización sobre Let's Get Louder, un compromiso para apoyar códigos de conducta en las conferencias de la comunidad Django, y gracias por el apoyo."
 ---
 
 He estado bastante callada las últimas semanas. Parte ha sido tiempo personal y parte por trabajo. Trabajando en algo que espero sea útil para quienes estamos perdidos sobre el tema del acoso sexual en la comunidad tecnológica. ¿Qué podemos realmente hacer y por dónde empezamos?

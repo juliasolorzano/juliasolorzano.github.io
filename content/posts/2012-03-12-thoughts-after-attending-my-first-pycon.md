@@ -2,6 +2,7 @@
 date: 2012-03-12
 slug: thoughts-after-attending-my-first-pycon
 title: Thoughts after attending my first PyCon
+description: "Reflections after attending a first PyCon as someone who mostly does front-end work."
 url: /blog/2012/mar/13/my-first-pycon/
 ---
 

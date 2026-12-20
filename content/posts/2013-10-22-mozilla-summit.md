@@ -2,6 +2,7 @@
 date: 2013-10-22
 slug: mozilla-summit
 title: 2013 Mozilla Summit
+description: "Highlights from the 2013 Mozilla Summit in Brussels, where Mozillians from around the world gathered."
 ---
 
 Earlier this month, I had the honor of being invited to attend the [2013 Mozilla Summit](https://wiki.mozilla.org/Summit2013) in Brussels, Belgium. It was an amazing experience and I wanted to share some of the highlights from my trip.

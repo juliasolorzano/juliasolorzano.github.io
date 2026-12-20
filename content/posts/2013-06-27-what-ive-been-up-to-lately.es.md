@@ -2,6 +2,7 @@
 date: 2013-06-27
 slug: what-ive-been-up-to-lately
 title: En qué he andado últimamente
+description: "Una actualización: la incorporación a Girl Develop It RDU como colíder y la organización de eventos y clases para mujeres en tecnología."
 ---
 
 Bueno. Ha pasado un rato desde que escribí una publicación. Principalmente porque... pues... he estado ocupada.

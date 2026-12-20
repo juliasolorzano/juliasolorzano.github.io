@@ -2,6 +2,7 @@
 date: 2013-03-20
 slug: thoughts-after-attending-my-second-pycon
 title: Reflexiones después de asistir a mi segundo PyCon
+description: "Reflexiones tras un segundo PyCon, incluyendo la ayuda en los tutoriales gratuitos de Python Young Coders para niños y jóvenes."
 ---
 
 Aquí estoy de nuevo, sentada en un aeropuerto esperando abordar mi vuelo de regreso de PyCon. ¡Y qué conferencia ha sido! ¿Por dónde empiezo...?

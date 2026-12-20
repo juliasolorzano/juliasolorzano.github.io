@@ -2,6 +2,7 @@
 date: 2012-05-07
 slug: reflections-on-imagine-how-creativity-works-by-jonah-lehrer
 title: Reflections on imagine how creativity works by jonah lehrer
+description: "Reflections on Jonah Lehrer's book Imagine: How Creativity Works, recommended after the Switchpoint conference in Saxapahaw, North Carolina."
 url: /blog/2012/may/7/reflection-imagine-how-creativity-works/
 ---
 

@@ -2,6 +2,7 @@
 date: 2013-01-10
 slug: empowering-women-by-teaching
 title: Empowering women by teaching
+description: "Why teaching women to program is one answer to getting more women into programming communities, after a first Girl Develop It Raleigh/Durham class."
 url: /blog/2013/jan/10/empowering-women-by-teaching/
 ---
 

@@ -2,6 +2,7 @@
 date: 2012-05-07
 slug: reflections-on-imagine-how-creativity-works-by-jonah-lehrer
 title: Reflexiones sobre Imagine How Creativity Works de Jonah Lehrer
+description: "Reflexiones sobre el libro Imagine: How Creativity Works de Jonah Lehrer, recomendado tras la conferencia Switchpoint en Saxapahaw, Carolina del Norte."
 ---
 
 El pasado abril, tuve el placer de asistir a [Switchpoint](https://www.instagram.com/switchpoint/) en Saxapahaw, Carolina del Norte. La conferencia reunió a personas de todos los ámbitos. Poetas beat estadounidenses, trabajadores de salud global, una partera africana y un promotor de tecnología keniano, todos se reunieron en un espacio por un día para ver qué pasaría. Fue bastante increíble.

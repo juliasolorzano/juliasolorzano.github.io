@@ -2,6 +2,7 @@
 date: 2011-12-14
 slug: sometimes-the-best-thing-you-can-do-is-walk-away
 title: A veces lo mejor que puedes hacer es alejarte
+description: "Por qué alejarse de un problema de código difícil puede ser mejor que perder el sueño por él."
 ---
 
 Es tarde. Demasiado tarde para alguien que se levanta constantemente entre las 5 y 6 de la mañana sin importar qué día de la semana sea.

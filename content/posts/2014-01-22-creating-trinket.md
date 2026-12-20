@@ -2,6 +2,7 @@
 date: 2014-01-22
 slug: creating-trinket
 title: Creating trinket
+description: "How an edtech startup rebranded Coursefork as trinket: why the old name wasn't working and how the new brand came together."
 ---
 
 For the past four weeks, I have been helping to lead a rebranding effort for [Coursefork](http://coursefork.org). It has been an interesting journey for our team and I wanted to share how we came up with our new brand.
