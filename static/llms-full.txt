@@ -67,7 +67,7 @@ Bachelor of Fine Arts, University of Kansas
 - Website: https://juliasolorzano.com
 - About: https://juliasolorzano.com/about/
 - Resume: https://juliasolorzano.com/resume/
-- Projects: https://juliasolorzano.com/projects/
+- Work: https://juliasolorzano.com/work/
 - Writing: https://juliasolorzano.com/writing/
 - LinkedIn: https://www.linkedin.com/in/juliasolorzano
 - GitHub: https://github.com/juliasolorzano

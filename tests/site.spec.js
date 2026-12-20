@@ -68,6 +68,45 @@ test.describe('Accessibility - Spanish homepage', () => {
   });
 });
 
+test.describe('AEO - hreflang x-default', () => {
+  const cases = [
+    ['/', 'https://juliasolorzano.com/'],
+    ['/es/', 'https://juliasolorzano.com/'],
+    ['/work/', 'https://juliasolorzano.com/work/'],
+    ['/es/work/', 'https://juliasolorzano.com/work/'],
+  ];
+
+  for (const [path, expected] of cases) {
+    test(`x-default on ${path} points to the English page`, async ({ page }) => {
+      await page.goto(path);
+      const xDefault = page.locator('head link[hreflang="x-default"]');
+      await expect(xDefault).toHaveCount(1);
+      await expect(xDefault).toHaveAttribute('href', expected);
+    });
+  }
+});
+
+test.describe('AEO - llms.txt files', () => {
+  const files = ['/llms.txt', '/llms-full.txt', '/es/llms.txt', '/es/llms-full.txt'];
+
+  for (const file of files) {
+    test(`${file} links to canonical site pages`, async ({ request }) => {
+      const res = await request.get(file);
+      expect(res.ok()).toBe(true);
+      const body = await res.text();
+      const paths = [...body.matchAll(/https:\/\/juliasolorzano\.com(\/[^\s)]*)?/g)]
+        .map((m) => m[1] || '/');
+      expect(paths.length).toBeGreaterThan(0);
+      for (const p of new Set(paths)) {
+        const page = await request.get(p);
+        expect(page.status(), `${file} links to ${p}`).toBe(200);
+        // Hugo alias pages return 200 but are just redirect stubs
+        expect(await page.text(), `${file} links to redirect ${p}`).not.toMatch(/http-equiv=["']?refresh/i);
+      }
+    });
+  }
+});
+
 test.describe('Component rendering', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/');

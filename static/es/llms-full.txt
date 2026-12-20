@@ -67,7 +67,7 @@ Licenciatura en Bellas Artes, Universidad de Kansas
 - Sitio web: https://juliasolorzano.com/es/
 - Acerca de: https://juliasolorzano.com/es/about/
 - Currículum: https://juliasolorzano.com/es/resume/
-- Proyectos: https://juliasolorzano.com/es/projects/
+- Trabajo: https://juliasolorzano.com/es/work/
 - Escritos: https://juliasolorzano.com/es/writing/
 - LinkedIn: https://www.linkedin.com/in/juliasolorzano
 - GitHub: https://github.com/juliasolorzano
